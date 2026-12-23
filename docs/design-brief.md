@@ -69,14 +69,14 @@ Rules:
 | Registered name | MOZ MORRIS LTD |
 | Company number | 09049340 |
 | Registered in | England and Wales |
-| Registered office | 59 Bath Street, Southampton, Hampshire, SO14 6GR |
+| Registered office | 124 City Road, London, EC1V 2NX (changed from 59 Bath Street, Southampton, SO14 6GR on 11 Nov 2026, AD01) |
 | Incorporated | 21 May 2014 |
 | Nature of business | SIC 62012, business and domestic software development |
 | Source | https://find-and-update.company-information.service.gov.uk/company/09049340 |
 
 Re-read the register at build time (CLAUDE.md rule 6).
 
-**Disclosure duty.** The Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 require a company's website to show its registered name, registered number, part of the UK where it is registered, and registered office address. So the registered office is required, not optional; `tasks/todo.md` section 2 says otherwise and should be corrected. These go in a small footer line: "Moz Morris Ltd. Registered in England and Wales, company 09049340. Registered office: 59 Bath Street, Southampton, SO14 6GR."
+**Disclosure duty.** The Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 require a company's website to show its registered name, registered number, part of the UK where it is registered, and registered office address. So the registered office is required, not optional; `tasks/todo.md` section 2 says otherwise and should be corrected. These go in a small footer line: "Moz Morris Ltd. Registered in England and Wales, company 09049340. Registered office: 124 City Road, London, EC1V 2NX."
 
 ### The answer (draft copy, 25 Sep 2026)
 
@@ -93,7 +93,7 @@ Inputs from Moz, 25 Sep 2026: based in London; currently a developer at Adaptive
 Notes on the copy:
 
 - Third person, because the page answers a question about the company. The source chip after paragraph 1 links to the Companies House record.
-- London is where the company works from. The registered office (Southampton) appears only in the disclosure footer, so the two do not look contradictory.
+- London is where the company works from. Since 11 Nov 2026 the registered office is in London too (it was Southampton), so the disclosure footer and the copy agree.
 - The 2013 to 2015 project list and client list come off the page, along with the Twitter and mozmorris.com links.
 - **Contact**: email only, `work@mozmorris.co.uk`. No phone number. Before deploy, confirm the address exists on the Mail-in-a-Box (mailbox or alias) and a test message arrives.
 - Links (25 Sep 2026): SignalForge `https://signalforge.uk/` (from Moz). Adaptive `https://weareadaptive.com/` (Adaptive Financial Consulting, London; found by search, confirmed by Moz). LinkedIn `https://www.linkedin.com/in/mozmorris` (search result titled "Moz Morris - SignalForge"). GitHub `https://github.com/MozMorris` (from the current page).
